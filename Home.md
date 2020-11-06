@@ -5,8 +5,6 @@
 ### Oefenen
 👩‍💻 D3 oefenen
 
-### Standups
-👩‍💻 Week 1
 
 ## ✨ Hier vind je het proces van het vak Functional Programming
 👩‍💻 [Debrief](https://github.com/wailingnaomi/functional-programming/wiki/Debrief)
