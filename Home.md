@@ -12,6 +12,8 @@
 👩‍💻 [Dataset inzichten](https://github.com/wailingnaomi/functional-programming/wiki/Dataset-insights)
 <br>
 👩‍💻 [Concept proces](https://github.com/wailingnaomi/functional-programming/wiki/Concept-proces)
+<br>
+👩‍💻 [Definitief concept](https://github.com/wailingnaomi/frontend-data/wiki/Definitief-concept)
 
 ### Oefenen
 👩‍💻 [freeCodeCamp - Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/freeCodeCamp---Basic-Data-Structures)
