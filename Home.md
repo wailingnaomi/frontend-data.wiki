@@ -3,7 +3,7 @@
 
 
 ### Oefenen
-👩‍💻 D3 oefenen
+👩‍💻 [D3 oefenen (Curran barchart)](https://github.com/wailingnaomi/frontend-data/wiki/D3-oefenen-(Curran-barchart))
 
 
 ## ✨ Hier vind je het proces van het vak Functional Programming
