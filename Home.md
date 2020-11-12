@@ -6,6 +6,8 @@
 ### Oefenen
 👩‍💻 [D3 oefenen (Curran barchart)](https://github.com/wailingnaomi/frontend-data/wiki/D3-oefenen-(Curran-barchart))
 
+### Leerproces en reflectie
+👩‍💻 [Leerproces](https://github.com/wailingnaomi/frontend-data/wiki/Leerproces)
 
 ## ✨ Hier vind je het proces van het vak Functional Programming
 👩‍💻 [Debrief](https://github.com/wailingnaomi/functional-programming/wiki/Debrief)
