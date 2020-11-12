@@ -8,6 +8,7 @@
 
 ### Leerproces en reflectie
 👩‍💻 [Leerproces](https://github.com/wailingnaomi/frontend-data/wiki/Leerproces)
+👩‍💻 [Reflectie](https://github.com/wailingnaomi/frontend-data/wiki/Reflectie)
 
 ## ✨ Hier vind je het proces van het vak Functional Programming
 👩‍💻 [Debrief](https://github.com/wailingnaomi/functional-programming/wiki/Debrief)
