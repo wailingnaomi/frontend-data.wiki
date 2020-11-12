@@ -1,5 +1,6 @@
 ## ✨ Hier vind je het proces van het vak Frontend Data
 👩‍💻 [Data inladen, filteren, opschonen](https://github.com/wailingnaomi/frontend-data/wiki/Data-inladen,-opschonen-en-filteren)
+<br>
 👩‍💻 D3 met rdw
 
 
