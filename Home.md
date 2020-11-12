@@ -2,7 +2,9 @@
 👩‍💻 [Data inladen, filteren, opschonen](https://github.com/wailingnaomi/frontend-data/wiki/Data-inladen,-opschonen-en-filteren)
 <br>
 👩‍💻 [Interactie tussen de data](https://github.com/wailingnaomi/frontend-data/wiki/Interactie-tussen-de-data)
-
+<br>
+<br>
+👩‍💻 [Functional patterns](https://github.com/wailingnaomi/frontend-data/wiki/Functional-patterns)
 
 ### Oefenen
 👩‍💻 [D3 oefenen (Curran barchart)](https://github.com/wailingnaomi/frontend-data/wiki/D3-oefenen-(Curran-barchart))
@@ -16,6 +18,9 @@
 👩‍💻 [Concept proces](https://github.com/wailingnaomi/functional-programming/wiki/Concept-proces)
 <br>
 👩‍💻 [Definitief concept](https://github.com/wailingnaomi/frontend-data/wiki/Definitief-concept)
+
+### Functional programming
+👩‍💻 [Uitleg functional programming](https://github.com/wailingnaomi/functional-programming/wiki/Functional-programming)
 
 ### Oefenen
 👩‍💻 [freeCodeCamp - Basic Data Structures](https://github.com/wailingnaomi/functional-programming/wiki/freeCodeCamp---Basic-Data-Structures)
