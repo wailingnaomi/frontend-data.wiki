@@ -17,6 +17,9 @@ d3.json(endpoint).then(data => {
     console.log("ruwe data", data)
 }
 ```
+![Schermafbeelding 2020-11-13 om 11 15 11](https://user-images.githubusercontent.com/55541888/99061271-997cfe00-25a1-11eb-8053-367ff873a7ac.png)
+
+
 
 ## Data filteren
 Het enige wat ik wil gebruiken van de dataset is de data van de **personenauto** en daarvan de kleuren en het merk. Hier heb ik aantal functies voor geschreven.
@@ -34,6 +37,8 @@ function autos(dataArr, specificValue) {
     return dataArr.filter((item) => item["voertuigsoort"] == specificValue)
 }
 ```
+![Schermafbeelding 2020-11-13 om 11 16 49](https://user-images.githubusercontent.com/55541888/99061392-c3362500-25a1-11eb-9d33-5bfe831ab9d5.png)
+
 
 ### Personenauto filteren op kleur en merk
 Vervolgens wil ik de data zo filteren dat ik alleen van de personenauto's de kleuren en het merk terug krijg:
@@ -60,6 +65,11 @@ function transformData(dataArr) {
     return leanData
 }
 ```
+
+![Schermafbeelding 2020-11-13 om 11 17 39](https://user-images.githubusercontent.com/55541888/99061479-e95bc500-25a1-11eb-890f-58dd2714e7fd.png)
+
+
+
 ## Data opschonen
 
 ### Opschonen in aparte arrays
@@ -113,6 +123,17 @@ function newArray(dataArr) {
     return Object.entries(dataArr).map(([key, value]) => ({key,value}));
 }
 ```
+
+filterData(): <br>
+![Schermafbeelding 2020-11-13 om 11 19 55](https://user-images.githubusercontent.com/55541888/99061766-540d0080-25a2-11eb-871b-4cd6f2222482.png)
+
+countUnique():<br>
+![Schermafbeelding 2020-11-13 om 11 20 46](https://user-images.githubusercontent.com/55541888/99061805-5bcca500-25a2-11eb-8822-44a1ab5869c6.png)
+
+newArray():<br>
+![Schermafbeelding 2020-11-13 om 11 21 47](https://user-images.githubusercontent.com/55541888/99061877-7010a200-25a2-11eb-8696-4f3615d2d816.png)
+
+
 
 Ik maak dezelfde stappen ook voor de merken die voorkomen bij personenauto's.
 
