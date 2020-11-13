@@ -1,4 +1,4 @@
-Nu ik de data hebt ingeladen, gefilterd en opgeschoond hebt kan ik nu de barchart maken. Ik heb het voorbeeld van Curran gebruikt om verder te werken. Een aantal stappen die ik heb gemaakt:
+Nu ik de data heb ingeladen, gefilterd en opgeschoond kan ik de barchart maken. Ik heb het voorbeeld van Curran gebruikt om verder te werken. Een aantal stappen die ik heb gemaakt:
 
 ## Data meegeven
 Eerst geef ik de data mee van 1 array, en deze maak ik zo dat hij helemaal goed staat.
